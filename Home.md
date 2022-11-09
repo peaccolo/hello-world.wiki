@@ -25,10 +25,18 @@ int result = 4 * 1;
 System.out.println(result);
 ```
 8. int로 변수 저장시 숫자값만 이용가능하다.
-9. 사용자값 입력 :  
+9. 사용자값 입력 
 ```               
-import java.util.Scanner;
+import java.util.Scanner;  첫줄
 Scanner scanner = new Scanner(System.in);
 int number = scanner.nextInt();
 System.out.println(number * 1); 
-```                   
+```
+10.반복문 구현
+```
+int i = 1;
+while(i < 10) {
+System.out.println(6 * i);
+i = i + 1;
+}
+```
