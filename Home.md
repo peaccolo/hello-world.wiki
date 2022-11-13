@@ -40,3 +40,10 @@ System.out.println(6 * i);
 i = i + 1;
 }
 ```
+11. 반복문에는 while문과 for문이 있다. 아래는 for문이다.
+```
+for(int j = 1; j< 10; j++) {
+			System.out.println(7 * j);
+			
+		}
+```
