@@ -41,9 +41,28 @@ i = i + 1;
 }
 ```
 11. 반복문에는 while문과 for문이 있다. 아래는 for문이다.
+    추가적으로 j++는 j+1과 같은 뜻이다.
 ```
 for(int j = 1; j< 10; j++) {
 			System.out.println(7 * j);
 			
 		}
 ```
+11.사용자값 입력과 if 구문 else 구문 사용하기
+```
+		System.out.println("구구단 중 출력할 단은? : ");
+		Scanner scanner = new Scanner(System.in);
+        int number = scanner.nextInt();
+		System.out.println("사용자가 입력한 값은 : " + number);
+		
+		if (number < 2) {
+			System.out.println("값을 잘못 입력했습니다.");
+			} else if (number > 9) {
+				System.out.println("값을 잘못 입력했습니다.");
+			} else {	for(int i = 1; i < 10; i++) {
+				System.out.println(number * i);
+				
+			}
+			}
+```
+
